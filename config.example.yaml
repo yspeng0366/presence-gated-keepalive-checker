@@ -1,0 +1,13 @@
+# Example evidence record shape only -- every value below is an
+# illustrative placeholder (fake id, made-up dates), not a real
+# keepalive record. The checker itself takes dicts in code; this file
+# just documents the field shape for pipeline authors. Dates are
+# calendar dates in the caller's local timezone.
+task_id: example-keepalive-1     # example identifier
+today: "2026-01-02"              # example: caller's local date today
+last_done_date: "2026-01-01"     # example: last completed local date
+user_present: true               # example: owner present now
+channel_available: true          # example: required channel usable
+claimed_by_self: false           # example: this agent has not claimed today
+claimed_by_peer: false           # example: no peer has claimed today
+claim_completed: false           # example: own claim not completed
